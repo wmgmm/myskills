@@ -52,8 +52,7 @@ This is a library of skills for Claude, and some will also work in Gemini and Co
 4. In **Instructions**, type `use the attached skill`.
 5. Save, then chat with the agent.
 
-<details>
-<summary><b>What skills are</b></summary>
+## What skills are
 
 Skills are folders of instructions, scripts and resources that an AI loads on its own when your request calls for them. A skill teaches the AI to do one job the same way each time, such as writing in your house style, analysing data with your method or running a routine task.
 
@@ -64,8 +63,6 @@ For more information, check out:
 - [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude)
 - [How to create custom skills](https://support.claude.com/en/articles/12512198-creating-custom-skills)
 - [Equipping agents for the real world with Agent Skills](https://anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)
-
-</details>
 
 ## About this library
 
@@ -89,16 +86,6 @@ skills/
 ## Disclaimer
 
 These skills are provided for demonstration and educational purposes. Test a skill in your own environment before you rely on it for important work.
-
-## What is in the library
-
-| Path | Contents |
-|---|---|
-| [`skills/`](skills) | The library: one subfolder per skill |
-| [`skills-for-any-chatbot/`](skills-for-any-chatbot) | Copies of the skills that work as a single file, ready to download |
-| [`template/`](template) | A starter skill to copy |
-| [`spec/`](spec) | Pointer to the Agent Skills specification |
-| [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) | The plugin marketplace listing |
 
 ## Licence
 
