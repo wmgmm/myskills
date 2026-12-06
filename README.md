@@ -65,7 +65,13 @@ Skills install as plugins. Pick a plugin name from the table above and install i
 /plugin install <plugin-name> --marketplace wmgmm/myskills
 ```
 
-For example, `/plugin install skill-tools --marketplace wmgmm/myskills`.
+For example:
+
+```
+/plugin install workplace-skills --marketplace wmgmm/myskills
+```
+
+The first time, Claude Code asks "Add marketplace?". Press `y` to add `wmgmm/myskills`. You then review the plugin and choose where to install it. You are asked this once; later installs from this library skip it.
 
 After installing, ask for the job in your own words. Claude picks the right skill up from your request.
 
