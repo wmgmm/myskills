@@ -90,8 +90,8 @@ Instructions, examples and guidelines go here.
 - `name`: a unique identifier, lowercase with hyphens, matching the folder name.
 - `description`: what the skill does and when to use it, written so a person browsing the library understands it at a glance.
 
-Start from [`template/`](template). To add a skill to this library, see [`CONTRIBUTING.md`](CONTRIBUTING.md).
+Start from [`template/`](template). To add a skill to this library, follow the house rules in [`skills/skill-builder/references/repo-conventions.md`](skills/skill-builder/references/repo-conventions.md).
 
 ## Licence
 
-Apache License 2.0. See [`LICENSE`](LICENSE); each skill folder also holds its own `LICENSE.txt`. Third-party material is credited in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+Apache License 2.0. Each skill folder holds its own `LICENSE.txt`. Third-party material is credited in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
