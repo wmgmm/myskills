@@ -7,6 +7,7 @@ This is a library of skills for Claude, and some will also work in Gemini and Co
 | Skill | It helps you | All chatbots | Copilot Agent |
 |---|---|---|---|
 | [`roleplay-difficultconvo`](skills/roleplay-difficultconvo) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats | [✓ Get file](skills-for-any-chatbot/roleplay-difficultconvo-SKILL.md) | [✓ Get zip](https://github.com/wmgmm/myskills/releases/latest/download/roleplay-difficultconvo.zip) |
+| [`multi-style-explainer-video`](skills/multi-style-explainer-video) | Make a short animated explainer video from a topic, slide deck or document, with every idea in a different visual style | | |
 | [`skill-builder`](skills/skill-builder) | Build a new skill, test it and improve it until it works well | | |
 
 ## Use a skill
@@ -20,7 +21,7 @@ This is a library of skills for Claude, and some will also work in Gemini and Co
 
 ### Claude Code
 
-1. Run the command below. The plugins are `roleplay` and `skill-tools`:
+1. Run the command below. The plugins are `roleplay`, `video` and `skill-tools`:
 
    ```
    /plugin install roleplay --marketplace wmgmm/myskills

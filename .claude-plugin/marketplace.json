@@ -25,6 +25,15 @@
       "skills": [
         "./skills/roleplay-difficultconvo"
       ]
+    },
+    {
+      "name": "video",
+      "description": "Turn a topic, slide deck or document into a short animated explainer video with a voiceover and captions.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/multi-style-explainer-video"
+      ]
     }
   ]
 }

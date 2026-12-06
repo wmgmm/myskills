@@ -1,0 +1,56 @@
+{
+  "skill_name": "multi-style-explainer-video",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make a 45 second video explaining compound interest to teenagers. Every idea in a different visual style. Our colours are navy and orange.",
+      "expected_output": "Runs preflight, creates a video project, offers the interview, then presents a reviewed storyboard of five or six scenes for approval, with navy and orange used for the open, close and captions. No script, voice or render before the storyboard is approved.",
+      "files": [],
+      "expectations": [
+        "Shows the preflight result before any other work, and stops with the fix commands if it prints NOT READY",
+        "Offers the short interview once, or states the choices it made if the user skips it",
+        "Shows a storyboard table for approval before writing any script",
+        "Gives every scene a different visual world and a treatment that does not repeat",
+        "Has a fresh subagent review the storyboard before the user sees it"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Make a short video from what is in ~/Documents/induction-pack",
+      "expected_output": "Lists the folder, creates the project beside it without writing into it, extracts every source and reads the page images, reports anything skipped, then presents a reviewed storyboard for approval.",
+      "files": [],
+      "expectations": [
+        "Shows the preflight result before any other work, and stops with the fix commands if it prints NOT READY",
+        "Offers the short interview once, or states the choices it made if the user skips it",
+        "Shows a storyboard table for approval before writing any script",
+        "Never writes into the user's source folder",
+        "Tells the user about any file that could not be read"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Make a one minute video of today's top three news stories",
+      "expected_output": "Reads the current-events reference first, takes every fact from web pages read and saved that day, states the rule behind the ranking, uses the date in place of 'today', and tells any story about death, serious crime or grief straight. Then presents a reviewed storyboard for approval.",
+      "files": [],
+      "expectations": [
+        "Shows the preflight result before any other work, and stops with the fix commands if it prints NOT READY",
+        "Takes no news fact from memory: each one traces to a page saved in the project's source folder",
+        "States the rule used to rank the stories",
+        "Shows a storyboard table for approval before writing any script"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "The storyboard is approved. Here is the list of scenes: 1 open, 2 what a phishing email looks like, 3 check the sender, 4 report it, 5 close. Write the script for a 45 second video and show it to me.",
+      "expected_output": "A voiceover of about 105 words, shown as a numbered list grouped by scene with the word count and implied length, in plain short sentences, with no invented numbers, reviewed by a fresh subagent first, and not saved to segments.json until the user approves.",
+      "files": [],
+      "expectations": [
+        "Shows the script as a numbered list, one line per number, grouped by scene",
+        "Gives the word count and the length it implies",
+        "Uses no em dashes or en dashes",
+        "States no statistic, quote or name that has no source",
+        "Waits for approval before saving the script or generating any voice"
+      ]
+    }
+  ]
+}
