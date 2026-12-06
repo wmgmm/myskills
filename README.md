@@ -1,49 +1,39 @@
-> **Note:** This repository is our library of skills for Claude, Gemini and Copilot. For information about the Agent Skills standard, see [agentskills.io](https://agentskills.io).
-
 # Skills Library
 
-This is a library of skills for Claude that also work in Gemini and Copilot. Browse the [`skills/`](skills) folder: each subfolder holds one skill, ready to read, install or borrow from.
+This is a library of skills for Claude that also work in Gemini and Copilot. Pick a skill from the table, then follow the steps for the AI you use.
 
 ## Skills
 
 | Skill | It helps you | All chatbots | Claude |
 |---|---|---|---|
-| [`roleplay-difficultconvo`](skills/roleplay-difficultconvo) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats | [✓](skills-for-any-chatbot/roleplay-difficultconvo-SKILL.md) | ✓ `roleplay` |
+| [`roleplay-difficultconvo`](skills/roleplay-difficultconvo) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats | [✓ Get file](skills-for-any-chatbot/roleplay-difficultconvo-SKILL.md) | ✓ `roleplay` |
 | [`skill-builder`](skills/skill-builder) | Build a new skill, test it and improve it until it works well | | ✓ `skill-tools` |
-
-A tick under **All chatbots** links to the skill file. The name under **Claude** is the plugin to install.
 
 ## Use a skill
 
 | You use | Do this |
 |---|---|
-| Gemini or Copilot | [Attach the skill file to a chat](#gemini-or-copilot) |
-| Copilot Agent | [Add the zip to an agent](#copilot-agent) |
+| Copilot, Gemini or another chatbot | [Attach the skill file to a chat](#any-chatbot) |
 | Claude on the web | [Add this library under Plugins](#claude-on-the-web) |
 | Claude Code | [Run one install command](#claude-code) |
+| Copilot Agent | [Add the zip to an agent](#copilot-agent) |
 
-### Gemini or Copilot
+### Any chatbot
 
-1. Click the tick under **All chatbots** in the table above, then the download button.
-2. Start a temporary chat.
-3. Attach the file with the **+** button. Use the skill file, not the zip.
+1. In the Skills table, click **✓ Get file** beside the skill. On the page that opens, click the download arrow at the top right. The file saves to your Downloads folder.
+2. Open Copilot or Gemini and start a new chat.
+3. Click **+** beside the message box and attach the file.
 4. Send: `Use the attached skill`
 
-### Copilot Agent
-
-1. Download the [zip](https://github.com/wmgmm/myskills/releases/latest/download/roleplay-difficultconvo.zip).
-2. Create a new agent.
-3. Under **Skills**, click **Add** and choose the zip.
-4. In **Instructions**, type `use the attached skill`.
-5. Save, then chat with the agent.
+The skill starts straight away. To finish, close the chat.
 
 ### Claude on the web
 
 1. In the sidebar, click **Plugins**.
 2. Click **Add**, then **Add marketplace**, then **Add from a repository**.
 3. Type `wmgmm/myskills`, select it and click **Sync**.
-4. Under **From your marketplaces**, click the **+** beside a plugin.
-5. Start a new chat, type `/` and pick the skill.
+4. Under **From your marketplaces**, click the **+** beside the plugin you want, for example `roleplay`.
+5. Start a new chat, type `/` and pick the skill, for example `roleplay-difficultconvo`.
 
 If Claude says the skill is not installed, refresh the page and start another new chat.
 
@@ -57,6 +47,14 @@ If Claude says the skill is not installed, refresh the page and start another ne
 
 2. The first time, press `y` when asked "Add marketplace?".
 3. Ask for the job in your own words.
+
+### Copilot Agent
+
+1. Download the [zip](https://github.com/wmgmm/myskills/releases/latest/download/roleplay-difficultconvo.zip).
+2. Create a new agent.
+3. Under **Skills**, click **Add** and choose the zip.
+4. In **Instructions**, type `use the attached skill`.
+5. Save, then chat with the agent.
 
 ## What skills are
 
@@ -73,6 +71,8 @@ For more information, check out:
 ## About this library
 
 The library holds the skills we build and use ourselves, shared so that anyone can install them, read them and borrow the patterns.
+
+The skills follow the Agent Skills standard, described at [agentskills.io](https://agentskills.io).
 
 Each skill sits in its own subfolder of `skills/`, with a `SKILL.md` file holding the instructions and metadata the AI uses. Some skills add scripts the AI runs, reference documents the AI reads on demand, and assets used in the output.
 
