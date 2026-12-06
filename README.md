@@ -1,8 +1,8 @@
-> **Note:** This repository is our library of skills for Claude, laid out like Anthropic's public skills repository, [anthropics/skills](https://github.com/anthropics/skills/tree/main). For information about the Agent Skills standard, see [agentskills.io](https://agentskills.io).
+> **Note:** This repository is our library of skills for Claude, Gemini and Copilot, laid out like Anthropic's public skills repository, [anthropics/skills](https://github.com/anthropics/skills/tree/main). For information about the Agent Skills standard, see [agentskills.io](https://agentskills.io).
 
 # Skills Library
 
-This is a library of skills for Claude. Browse the [`skills/`](skills) folder: each subfolder holds one skill, ready to read, install or borrow from.
+This is a library of skills for Claude that also work in Gemini and Copilot. Browse the [`skills/`](skills) folder: each subfolder holds one skill, ready to read, install or borrow from.
 
 ## What skills are
 
@@ -51,6 +51,7 @@ These skills are provided for demonstration and educational purposes. Test a ski
 | Skill | It helps you | Install with plugin |
 |---|---|---|
 | [`skill-builder`](skills/skill-builder) | Build a new skill, test it and improve it until it works well | `skill-tools` |
+| [`roleplay-difficultconvo`](skills/roleplay-difficultconvo) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats. "Use the attached skill for the following conversation" | `workplace-skills` |
 
 More skills arrive here as we add them.
 
@@ -71,6 +72,25 @@ After installing, ask for the job in your own words. Claude picks the right skil
 ### Claude.ai and the Claude API
 
 Download a skill's subfolder, zip it and upload it as a custom skill. Anthropic's README carries the current guides: [Try in Claude Code, Claude.ai, and the API](https://github.com/anthropics/skills/tree/main#try-in-claude-code-claudeai-and-the-api).
+
+### Gemini, Copilot and other assistants
+
+Each skill is a plain `SKILL.md` file in the open Agent Skills format, which Gemini and Microsoft 365 Copilot also read. There are two ways to use one.
+
+**Attach it to a chat.** Start a new chat, attach the skill's `SKILL.md` with the + button and send:
+
+```
+Use the attached skill for the following conversation
+```
+
+A temporary chat keeps the session out of your history and memory.
+
+**Add it to your skills.** Upload `SKILL.md` on its own, or a zip with `SKILL.md` at the top level.
+
+- Gemini: Customize, then Skills, then Create, then Upload.
+- Microsoft 365 Copilot Chat: Agents, then More agents, then the drop-down beside Add, then Upload skill.
+
+A skill that runs scripts, such as `skill-builder`, needs Claude Code.
 
 ## Creating a basic skill
 
