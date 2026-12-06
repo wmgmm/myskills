@@ -133,6 +133,12 @@ def main(argv):
         print(f"[FAIL] marketplace.json lists {path.relative_to(REPO_ROOT)} but no SKILL.md exists there")
         failed = True
 
+    if argv[1] == "--all":
+        from sync_chatbot_skills import problems  # imported late: that module imports this one
+        for item in problems():
+            print(f"[FAIL] skills-for-any-chatbot: {item}. Run scripts/sync_chatbot_skills.py")
+            failed = True
+
     return 1 if failed else 0
 
 

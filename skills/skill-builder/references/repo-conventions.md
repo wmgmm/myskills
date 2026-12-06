@@ -54,9 +54,10 @@ Every skill folder carries `LICENSE.txt` with the Apache License 2.0. `new_skill
 1. `python skills/skill-builder/scripts/new_skill.py <name> --plugin <plugin>` scaffolds the folder and registers it in the marketplace.
 2. Write `SKILL.md` and `evals/evals.json`, then run the eval loop described in `SKILL.md`. Keep eval workspaces (`<name>-workspace/`) out of git; `.gitignore` covers them.
 3. Add a row to the "Skills" table in the root `README.md` and write the plugin description.
-4. `python skills/skill-builder/scripts/validate_skill.py --all` must print no errors (needs PyYAML).
+4. `python skills/skill-builder/scripts/sync_chatbot_skills.py` copies each skill that works as a single file into `skills-for-any-chatbot/`. Add its row to the table in that folder's `README.md`.
+5. `python skills/skill-builder/scripts/validate_skill.py --all` must print no errors (needs PyYAML). It fails when a copy is missing or out of date (checked).
 
-Keep the top level of the repo matching the template, https://github.com/anthropics/skills: `.claude-plugin/`, `skills/`, `spec/`, `template/`, `.gitignore`, `README.md` and `THIRD_PARTY_NOTICES.md`. Add nothing else there.
+Keep the top level of the repo matching the template, https://github.com/anthropics/skills: `.claude-plugin/`, `skills/`, `spec/`, `template/`, `.gitignore`, `README.md` and `THIRD_PARTY_NOTICES.md`. The one addition is `skills-for-any-chatbot/`, the download folder for people who use Gemini, Copilot or another chatbot. Add nothing else there.
 
 ## Git
 

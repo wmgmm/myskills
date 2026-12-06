@@ -12,3 +12,4 @@ Changes made for the wmgmm/myskills repository:
 - Updated references to the skill's name in `references/schemas.md`, `scripts/aggregate_benchmark.py` and `scripts/utils.py`.
 - Aligned the workspace layout in `SKILL.md` with what the scripts read (`eval-<ID>-<name>/<config>/run-1/outputs/`), set the test prompt count to 3 to 5, and added a line on testing multi-turn skills.
 - `eval-viewer/generate_review.py` also looks for `eval_metadata.json` two folders above a run, and `scripts/aggregate_benchmark.py` reports the real number of runs.
+- Added `scripts/sync_chatbot_skills.py`, which copies single-file skills into `skills-for-any-chatbot/`; `scripts/validate_skill.py --all` fails when a copy is stale.
