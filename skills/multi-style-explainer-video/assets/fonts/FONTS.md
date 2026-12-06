@@ -17,6 +17,9 @@ line and licence address below are read from each font file's own metadata.
 
 The full text of the SIL Open Font License 1.1 is in `OFL.txt` in this folder. The Apache License 2.0 text is in `LICENSE.txt` at the top of the skill.
 
+Two limits to plan around: Bungee has capital letters only, so lower-case text shows as capitals.
+`LibreBaskerville.ttf` is the Regular weight only, so bold is drawn by the browser and looks heavier and rougher.
+
 The fonts are unmodified. They may be used, embedded in videos and redistributed under those
 licences, but not sold on their own. Any other font a scene needs must be added to the project's
 `assets/fonts/` as a file whose licence allows it.

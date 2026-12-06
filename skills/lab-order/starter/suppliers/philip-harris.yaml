@@ -1,0 +1,30 @@
+# Switched on 30/11/2026. Settings below were read during a simulated test order (26/11/2026); confirm.
+id: philip-harris
+name: "Philip Harris"
+domain: www.philipharris.co.uk
+searchUrl: "https://www.philipharris.co.uk/search?phrase={query}"   # seen live 26/11/2026
+loginRequired: false
+browser: chrome
+delivery:
+  # Read from www.philipharris.co.uk/help-and-advice/your-order/delivery and /important-chemical-ordering-information in Chrome, 30/11/2026:
+  #   Standard delivery: "Free over £40 exc. VAT" / "£3.95 + VAT on smaller orders"
+  #   Chemical delivery charge per order: "Non hazardous chemicals only £8.25"; "Hazardous chemicals, or a mixture ... £30.00"
+  # The £8.25 for non-hazardous chemicals can't be expressed here: add it by hand when an order has chemicals but none hazardous.
+  chargePounds: 3.95
+  freeOverPounds: 40
+  hazardousSurchargePounds: 30
+notes: "Every chemical says it needs authorisation / a school account to buy: check the school has one before ordering chemicals here."
+siteTips:
+  - "Cookie banner on first visit: \"Accept All Cookies\". Search box at the top; results page is www.philipharris.co.uk/search?phrase=<words>."
+  - "get_page_text on a results page returns only the first card: use find (\"links whose text starts with Philip Harris ...\") then read_page on a link's ref for its href (/product/fe000NNNNN)."
+  - "Prices show \"£x exc. VAT\" then \"£y inc. VAT\": use the exc. VAT one. Product code is on the page as \"Product code: B8A68962\" (also PP00054271 for equipment)."
+  - "Every chemical shows \"Restricted Product\" and \"requires authorisation to purchase\" / \"a licence is required\" text: site-wide boilerplate (needs a school account), not a CLEAPSS flag."
+  - "Chemicals: \"Direct Delivery – up to N weeks/days\" = stock unknown, lead time N. Chemicals carry an £8.25 chemical delivery charge; other goods free next day over £40 ex VAT."
+  - "Documents (SDS) tab is empty until clicked; product photos are mostly a placeholder logo."
+  - "Site names: potassium permanganate = \"Potassium Manganate(VII)\"; copper sulfate = \"Copper (II) Sulfate-5-Water\"; iodine 1% in KI = Lugol's; no live pondweed/Elodea."
+  - "Some equipment has \"Buy 10+ Save 8%\" prices: record the single-item price."
+  - "Searching \"UNILAB BEK\" lists the whole own-brand mounted circuit range (52 on 30/11/2026). On results cards a \"Buy More Save More\" item can show the bulk price first (BEK Bulb Holder £2.25): the single price (£2.99) is on the product page. No holder-only SBC mount; \"SBC\" finds the Mounted Lamp PP055147."
+  - "Search matches ANY word: extra words widen it (\"power supply 1.5A\" = 2,488 results, \"power supply\" = 132), so search the bare noun. Results are in the DOM as cards with \"Product code: X Copy <name> ... £x exc. VAT\"; 40 load per page. (30/11/2026)"
+  - "4 mm plug leads are \"Stackable Plug Lead\" (Premium singles 500 mm £4.49 and 1000 mm £4.99; Economy packs of 5; lengths 100/250/500/750/1000 mm, no 300 mm). Meters: \"eisco Digital\" bench meters and \"UNILAB BEK Digital\" compact ones; no class packs. Search pages can take about 10 s to finish loading. (30/11/2026)"
+  - "Product pages are /product/fe000NNNNN where the digits follow PP000 codes (PP00058310 = fe00058310). \"Save 15% ... with code PHRESTOCK15\" on a page is a promo code, not the price. Site names: \"Ferrofluid\" (one word), \"Lascells Newton Weighing Scales\", \"UV Torch - 395nm\", \"Cast Acrylic\" sheets (no fluorescent). No radiant heater. Bathroom scales in kg are \"Platform Scales\" B8A51172 (search \"scales\"; \"bathroom\" misses them). (30/11/2026)"
+  - "Site names: \"Lascells Microwave Transmitter\" / \"Receiver\" (sold separately), \"Ceramic Ring Magnet\", \"Boyle's Law Apparatus\", \"Rubber Stoppers Solid - Bottom Diameter 13mm - Pack of 10\" (search \"bung\"), \"Classmates A4 Graph Paper ... 1 Ream\". Glass beakers come only in packs of 10 or 12. The only mains UV lamp is the UNILAB UVC (253.7 nm). (30/11/2026)"

@@ -1,0 +1,35 @@
+# Layout of the final order sheet. Best guess at a UK school finance requisition
+# (PS Financials / Access Education / SIMS FMS style). Reorder or rename here once
+# the real screen is known. Keys are fixed; labels and order are yours.
+header:
+  - { key: supplierName, label: Supplier }
+  - { key: supplierAccount, label: Supplier account no. }
+  - { key: requisitionDate, label: Requisition date }
+  - { key: requestedBy, label: Requested by }
+  - { key: department, label: Department }
+  - { key: costCentre, label: Cost centre }
+  - { key: deliveryAddress, label: Delivery address }
+  - { key: requiredBy, label: Required by }
+  - { key: notes, label: Notes }
+columns:
+  - { key: line, label: Line }
+  - { key: description, label: Product description }
+  - { key: productCode, label: Product code }
+  - { key: quantity, label: Quantity }
+  - { key: unitOfIssue, label: Pack size }
+  - { key: unitPrice, label: Unit price ex VAT (£) }
+  - { key: lineTotal, label: Line total ex VAT (£) }
+  - { key: vatCode, label: VAT code }
+  - { key: nominalCode, label: Nominal code }
+  - { key: requested, label: Your list said }  # for checking: not keyed into finance
+  - { key: checkedOn, label: Price checked }  # for checking: not keyed into finance
+  - { key: sourceUrl, label: Product page (to check) }  # click to confirm the price and item
+vatCodes:
+  S: 20   # standard rate %
+  Z: 0    # zero rate %
+defaultVatCode: S
+defaults:
+  requestedBy: "Science technician"   # put your name here
+  department: Science
+  costCentre: SCI
+  deliveryAddress: "[Science prep room, your school, street, town, postcode]"   # replace with your delivery address

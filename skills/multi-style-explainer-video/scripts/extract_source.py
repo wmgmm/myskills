@@ -55,6 +55,9 @@ def page_text(raw):
     return "\n".join(x for x in lines if len(x) > 1)
 
 
+seen_pages = {}
+
+
 def download(url):
     """Save a web page into source/ as it was served, with the time it was fetched."""
     import datetime, urllib.request, urllib.error
@@ -63,11 +66,21 @@ def download(url):
     dest = os.path.join(tmp, slug + ".html")
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; explainer-video-source-reader)", "Accept": "text/html"})
-        open(dest, "wb").write(urllib.request.urlopen(req, timeout=60).read())
+        resp = urllib.request.urlopen(req, timeout=60)
+        body, final = resp.read(), resp.geturl()
+        open(dest, "wb").write(body)
     except (urllib.error.URLError, OSError) as e:
         print(f"COULD NOT FETCH {url}: {e}\n  Some sites refuse automated readers. Use another outlet for the same story, or ask the user to save the page. Do not work around a paywall or a refusal.")
         return None
-    fetched[dest] = (url, datetime.datetime.now().astimezone().strftime("%Y-%m-%d %H:%M %Z"))
+    bare = lambda u: re.sub(r"^https?://(www\.)?", "", u).rstrip("/")
+    if bare(final) != bare(url):
+        print(f"REDIRECTED: {url}\n  was served from {final}\n  Check that this is the page you meant before relying on it.")
+    import hashlib
+    digest = hashlib.sha256(body).hexdigest()
+    if digest in seen_pages:
+        print(f"SAME PAGE AS {seen_pages[digest]}: {url} returned identical content, so it is not a second source.")
+    seen_pages.setdefault(digest, url)
+    fetched[dest] = (final, datetime.datetime.now().astimezone().strftime("%Y-%m-%d %H:%M %Z"))
     return dest
 
 
@@ -105,6 +118,8 @@ for src in files:
         open(os.path.join(out, "text.txt"), "w", encoding="utf8").write(txt)
         url, when = fetched.get(src, (src, "a local file"))
         dated = re.findall(r"(?:datePublished|dateModified|article:published_time)\W+(\d{4}-\d\d-\d\dT[\d:]+)", open(src, encoding="utf8", errors="replace").read())
+        if not dated:  # fall back to a date printed on the page, e.g. "Published 27 October 2016"
+            dated = re.findall(r"(?:Published|Updated|Last updated|Reviewed)\W{1,3}(\d{1,2} [A-Z][a-z]+ \d{4})", txt)
         note = f"web page, {len(txt.split())} words, fetched {when}, page dated {dated[0] if dated else 'UNKNOWN: check the page itself'}"
         print(f"{name}: {note} -> {out}/text.txt")
         index.append((name, url, note)); continue

@@ -109,6 +109,9 @@ end of the right group, dated, with the cause.
   and laid streaks over five other scenes; both checks passed and only the stills showed it.
   The filter must end with `<feComposite in2="SourceGraphic" operator="in"/>`. `audit.py` now
   fails a filter without it (2026-12-06).
+- **Numbers on screen imply a ranking.** Panels numbered 1, 2, 3 beside "most common" claimed an order
+  the source did not give; every measured check passed and only the visual review caught it. Number
+  items only when the source ranks them (2026-12-06).
 - **`content_overlap` can be false on text with a displacement filter.** Take a still at that
   time; if the text is clear, add `data-layout-allow-overlap` to it (2026-12-06).
 

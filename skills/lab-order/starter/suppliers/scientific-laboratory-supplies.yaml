@@ -1,0 +1,22 @@
+# Scientific Laboratory Supplies (SLS). Added 30/11/2026. Checked in Chrome 30/11/2026: search address.
+id: scientific-laboratory-supplies
+name: "Scientific Laboratory Supplies (SLS)"
+domain: www.scientificlabs.co.uk
+searchUrl: "https://www.scientificlabs.co.uk/search/{queryPct}"   # seen live 30/11/2026; words must be joined by %20 (a + matches any word)
+loginRequired: false
+browser: chrome
+delivery:
+  # Read from www.scientificlabs.co.uk/deliverycharges in Chrome, 30/11/2026:
+  #   "Our standard delivery charge is £18.00." "Next day £20.00" "Direct Chemical Delivery £24.00"
+  # No free-delivery threshold is stated. A school account may have its own terms: confirm.
+  chargePounds: 18
+  hazardousSurchargePounds: 24
+siteTips:
+  - "Search results are a table: code, description, pack size (e.g. PK12, EACH), list price, visible without signing in."
+  - "A research-lab supplier: school physics kit may be missing (\"ammeter\" gave 0 results on 30/11/2026). Glassware and chemicals are there (\"beaker\": 277)."
+  - "A Cookiebot box (Customize / Allow all) sits over the page on first visit; the results behind it can still be read."
+  - "Multi-word search: join words with %20 (/search/pipette%20filler = 30 results, all words matched). A + between words matches any word (1,787 results) and loads slowly. Results are not a <table>: read the rows around a[href*=/product/] links. (30/11/2026)"
+  - "0 results on 30/11/2026 for: variable resistor, potentiometer, rheostat, hand generator, dynamo, renewable energy, current meter. Has rock salt (CHE3166). Product pages are /product/<category>/<CODE>."
+  - "0 results on 30/11/2026 also for: voltmeter, volt meter, 4mm lead, connecting lead (\"banana plug\" finds only pH electrodes). No school meters or plug leads."
+  - "A code ending -P (TRO1140-P) or starting F2 is the same product at a sale price (\"Black Friday\", \"Promotional Offer\"); the plain code carries the list price. Has tray trolleys (TRO11xx). 0 results on 30/11/2026 for: thermistor component, optical prism, infrared lamp, radiant heater, acrylic sheet, bathroom scales, newton, spring balance, neodymium magnet, ferrofluid. An empty search says \"SEARCH RESULTS (0)\"."
+  - "Rubber bungs are \"Natural Red Rubber Bung Solid; No <bottom mm>\" (STO50xx, sold PK10 or PK20): search \"rubber bung\", not \"stopper\". Opening /search/<CODE> goes straight to the product page. Search is fuzzy (\"Boyle\" lists Bolle eyewear). 0 results on 30/11/2026 for: graph paper, gas law, ring magnet, Germaglow; \"microwave\" is ovens and vials only. (30/11/2026)"

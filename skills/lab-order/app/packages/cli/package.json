@@ -1,0 +1,14 @@
+{
+  "name": "@lab/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "dependencies": {
+    "@lab/core": "*",
+    "commander": "^15.1.0"
+  },
+  "bin": {
+    "lab": "dist/main.js"
+  }
+}

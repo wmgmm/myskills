@@ -1,0 +1,26 @@
+# Better Equipped. Added 30/11/2026. Checked in Chrome 30/11/2026: search address, SKU style.
+id: better-equipped
+name: "Better Equipped"
+domain: www.betterequipped.co.uk
+searchUrl: "https://www.betterequipped.co.uk/catalogsearch/result/?q={query}"   # seen live 30/11/2026
+# Codes seen for this supplier (1020, 0058, 1389, 80592, 993200, 92208). Leading zeros matter.
+observedCodes: ["1020", "0058", "1389", "1152", "80592", "993200", "92208"]
+productCodePattern: "^\\d{4,6}$"
+loginRequired: false
+browser: chrome
+delivery:
+  # Read from www.betterequipped.co.uk/delivery-options in Chrome, 30/11/2026:
+  #   "UK Mainland FREE DELIVERY for all orders over £35.00 + VAT when you order on our webshop ... FREE DELIVERY for all orders over £75.00 + VAT for orders placed by phone, email or post."
+  #   "£7.49 delivery charge for all UK mainland orders £35.00 or under (not including VAT)"
+  #   "No delivery surcharges for our Chemicals range for UK mainland delivery destinations."
+  # If the school orders by purchase order (email or post), free delivery starts at £75, not £35: confirm how the school orders.
+  chargePounds: 7.49
+  freeOverPounds: 35
+  hazardousSurchargePounds: 0
+siteTips:
+  - "Search results show each product as name, \"SKU: 1020\", then one price. A toggle at the top right switches Inc VAT / Ex VAT: check which is on before reading a price."
+  - "Codes are 4 to 6 digits and can start with 0 (0058): keep the leading zero."
+  - "Cookie notice is a thin bar at the bottom; it does not block the page."
+  - "VAT toggle top right: when \"Inc VAT\" is struck through and the knob sits next to \"Ex VAT\", prices are ex VAT (0077 showed £6.23, 30/11/2026). Product pages are /<name>-<sku>."
+  - "Ex VAT is on when the toggle checkbox #chkVAT is checked (30/11/2026). Search the bare noun: \"prism\" lists the glass and acrylic prisms (0322 to 0324, 0317, 0318, 1865 to 1869); \"Triangular Prism\" finds only acrylic blocks."
+  - "Result cards are .cat-itm; each price sits in [data-price-amount] with data-label \"Excl. tax\" when ex VAT is on. A search with no hits falls back to \"results using some of your search terms\" (unrelated items). No ring magnets, microwave transmitters or UV hand lotion (30/11/2026)."

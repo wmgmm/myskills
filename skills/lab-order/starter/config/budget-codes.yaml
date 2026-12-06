@@ -1,0 +1,4 @@
+# One science budget. Replace the nominal code with your school's. Every line is charged to it, so the tool never asks.
+# To split by subject later, list more codes here.
+codes:
+  - { code: SCI, name: Science, department: Science, nominal: "0000" }

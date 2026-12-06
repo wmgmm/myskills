@@ -1,0 +1,22 @@
+{
+  "name": "@lab/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "csv-parse": "^7.0.3",
+    "exceljs": "^4.4.0",
+    "jszip": "^3.10.1",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  }
+}

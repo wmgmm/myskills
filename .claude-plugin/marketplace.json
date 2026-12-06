@@ -34,6 +34,15 @@
       "skills": [
         "./skills/multi-style-explainer-video"
       ]
+    },
+    {
+      "name": "lab-order",
+      "description": "Price a school science shopping list across three UK suppliers and get an Excel order sheet back.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/lab-order"
+      ]
     }
   ]
 }

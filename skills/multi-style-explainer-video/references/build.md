@@ -109,6 +109,8 @@ warnings are known and harmless:
   deliberately snug;
 - `captions: frame.md names font "Inter" but no matching ... was found`: Inter is loaded from
   Google Fonts, so captions still render in it (confirm in the stills);
+- `--describe: GEMINI_API_KEY not set, skipping` from `stills.py`: an optional engine feature this skill
+  does not use; no key is needed;
 - `caption_track_kind_missing`, `studio_missing_editable_id`, `composition_file_too_large`:
   advice for an editor this skill does not use;
 - a line about fetching "EB Garamond": the caption skin's unused default font.

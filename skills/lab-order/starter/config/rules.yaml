@@ -1,0 +1,19 @@
+# Selection rule thresholds. Change these to suit the school; the tool reads them on every run.
+freshDays: 14                 # catalogue prices younger than this skip a fresh lookup
+contractedWithinPercent: 5    # prefer a contracted supplier when within this % of the cheapest
+consolidate:
+  maxExtraPounds: 5           # move a line to a supplier already on the order if it costs no more than this extra...
+  maxExtraPercent: 5          # ...or no more than this % extra
+freeDeliveryNudgePounds: 20   # flag a supplier this close to free delivery
+extraSupplierPounds: 5        # auto-route: each extra supplier must save at least this much (delivery included) to stay on the order
+priceRisePercent: 10          # ask the technician when a price rose more than this since the last order
+closeCallPounds: 1            # ask the technician when the two best options are this close but differ in pack or brand
+priceSanity:                  # found prices outside these go to review instead of the catalogue
+  minPackPounds: 0.10
+  maxEachPounds: 2000
+  maxPerLitrePounds: 400
+  maxPerKgPounds: 2000
+pageCap: 100                  # most supplier pages per run
+supplierDelaySeconds: 5       # wait between pages on the same supplier
+maxRetries: 1                 # try a lookup again once if the browser timed out or crashed
+supplierFailureLimit: 3       # stop checking a supplier after this many failed lookups in a row

@@ -23,7 +23,8 @@ asking.
 Fixed defaults unless the user says otherwise: UK English, no em dashes or en dashes anywhere,
 captions on, output stays on the local machine (give the user file paths, publish nothing).
 
-Throughout, `S` means this skill's folder. Scripts are run as `python3 S/scripts/<name>.py`
+Throughout, `S` means this skill's folder: the folder that holds this file (Claude Code states it as the
+skill's base directory when the skill loads). Scripts are run as `python3 S/scripts/<name>.py`
 from inside the video project folder, except `preflight.py` and `new_project.py`, which run
 from anywhere because the project does not exist yet.
 

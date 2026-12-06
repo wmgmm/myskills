@@ -9,7 +9,8 @@ and redone on its own. The voice is set in `video.json`:
 
 ## Kokoro (default: free, local, nothing leaves the machine)
 
-Voices: `bm_george` and `bf_emma` (British), `am_michael`, `am_adam`, `af_heart`, `af_nova`,
+Voices: `bm_george`, `bf_emma`, `bm_lewis` and `bf_isabella` (British; these four are the samples
+`voice.py samples` makes), `am_michael`, `am_adam`, `af_heart`, `af_nova`,
 `af_sky` (American). For UK English use a `b` voice. Speed 1.2 suits this fast format; 1.0 is
 calmer. The first use downloads the voice model.
 
