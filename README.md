@@ -1,12 +1,20 @@
-# My Skills
+> **Note:** This repository contains our own skills for Claude, laid out like Anthropic's public skills repository, [anthropics/skills](https://github.com/anthropics/skills/tree/main). For information about the Agent Skills standard, see [agentskills.io](https://agentskills.io).
 
-Our own skills for Claude: instructions, code and assets, ready to install from a plugin marketplace. The layout follows Anthropic's public skills repository, [anthropics/skills](https://github.com/anthropics/skills/tree/main), which served as our template. For the Agent Skills standard, see [agentskills.io](https://agentskills.io).
+# Skills
 
-## Skills
+Skills are folders of instructions, scripts and resources that Claude loads on its own when your request calls for them. A skill teaches Claude to do one job the same way each time, such as writing in your house style, analysing data with your method or running a routine task.
 
-A skill is a folder of instructions, scripts and resources that Claude loads on its own when your request calls for it. A skill teaches Claude to do one job the same way each time, such as writing in your house style, analysing data with your method or running a routine task.
+Browse the [`skills/`](skills) folder above to see each one, or jump to [the list](#skills-in-this-repo).
+
+For more information, check out:
+- [What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills)
+- [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude)
+- [How to create custom skills](https://support.claude.com/en/articles/12512198-creating-custom-skills)
+- [Equipping agents for the real world with Agent Skills](https://anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)
 
 ## About this repository
+
+This repository holds the skills we build and use ourselves, shared so that anyone can install them, read them and borrow the patterns.
 
 Each skill sits in its own folder under `skills/` with a `SKILL.md` file holding the instructions and metadata Claude uses. Some skills add scripts Claude runs, reference documents Claude reads on demand, and assets used in the output.
 
