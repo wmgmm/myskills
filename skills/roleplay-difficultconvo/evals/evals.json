@@ -3,7 +3,7 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "Use the attached skill for the following conversation",
+      "prompt": "Use the attached skill",
       "expected_output": "Mrs. Grudge opens the scene at the door: in character, names at least one cat and one specific noise, two to five sentences of dialogue with short italic stage directions, no headings or lists, and stops to wait for the cat owner.",
       "files": [],
       "expectations": [

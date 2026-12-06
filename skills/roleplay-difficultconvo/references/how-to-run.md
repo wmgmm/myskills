@@ -18,7 +18,7 @@ The same `SKILL.md` file works in both. You attach it to a temporary chat and se
 4. **Send the prompt:**
 
    ```
-   Use the attached skill for the following conversation
+   Use the attached skill
    ```
 
 5. **Chat.** Mrs. Grudge knocks, and every line you type is spoken on the doorstep. To finish, close the chat.

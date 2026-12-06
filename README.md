@@ -6,10 +6,12 @@ This is a library of skills for Claude that also work in Gemini and Copilot. Bro
 
 ## Skills
 
-| Skill | It helps you | Download | Claude plugin |
+| Skill | It helps you | All chatbots | Claude |
 |---|---|---|---|
-| [`roleplay-difficultconvo`](skills/roleplay-difficultconvo) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats | [Skill file](skills-for-any-chatbot/roleplay-difficultconvo-SKILL.md) · [Zip](https://github.com/wmgmm/myskills/releases/latest/download/roleplay-difficultconvo.zip) | `roleplay` |
-| [`skill-builder`](skills/skill-builder) | Build a new skill, test it and improve it until it works well | Needs Claude Code | `skill-tools` |
+| [`roleplay-difficultconvo`](skills/roleplay-difficultconvo) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats | [✓](skills-for-any-chatbot/roleplay-difficultconvo-SKILL.md) | ✓ `roleplay` |
+| [`skill-builder`](skills/skill-builder) | Build a new skill, test it and improve it until it works well | | ✓ `skill-tools` |
+
+A tick under **All chatbots** links to the skill file. The name under **Claude** is the plugin to install.
 
 ## Use a skill
 
@@ -22,14 +24,14 @@ This is a library of skills for Claude that also work in Gemini and Copilot. Bro
 
 ### Gemini or Copilot
 
-1. Open the skill file from the table above and click the download button.
+1. Click the tick under **All chatbots** in the table above, then the download button.
 2. Start a temporary chat.
 3. Attach the file with the **+** button. Use the skill file, not the zip.
-4. Send: `Use the attached skill for the following conversation`
+4. Send: `Use the attached skill`
 
 ### Copilot Agent
 
-1. Download the zip.
+1. Download the [zip](https://github.com/wmgmm/myskills/releases/latest/download/roleplay-difficultconvo.zip).
 2. Create a new agent.
 3. Under **Skills**, click **Add** and choose the zip.
 4. In **Instructions**, type `use the attached skill`.
@@ -47,7 +49,7 @@ If Claude says the skill is not installed, refresh the page and start another ne
 
 ### Claude Code
 
-1. Run the command below, with any plugin name from the Skills table:
+1. Run the command below, with any plugin name from the **Claude** column:
 
    ```
    /plugin install roleplay --marketplace wmgmm/myskills
