@@ -4,10 +4,10 @@ This is a library of skills for Claude that also work in Gemini and Copilot. Pic
 
 ## Skills
 
-| Skill | It helps you | All chatbots | Claude |
+| Skill | It helps you | All chatbots | Copilot Agent |
 |---|---|---|---|
-| [`roleplay-difficultconvo`](skills/roleplay-difficultconvo) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats | [✓ Get file](skills-for-any-chatbot/roleplay-difficultconvo-SKILL.md) | ✓ `roleplay` |
-| [`skill-builder`](skills/skill-builder) | Build a new skill, test it and improve it until it works well | | ✓ `skill-tools` |
+| [`roleplay-difficultconvo`](skills/roleplay-difficultconvo) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats | [✓ Get file](skills-for-any-chatbot/roleplay-difficultconvo-SKILL.md) | [✓ Get zip](https://github.com/wmgmm/myskills/releases/latest/download/roleplay-difficultconvo.zip) |
+| [`skill-builder`](skills/skill-builder) | Build a new skill, test it and improve it until it works well | | |
 
 ## Use a skill
 
@@ -39,7 +39,7 @@ If Claude says the skill is not installed, refresh the page and start another ne
 
 ### Claude Code
 
-1. Run the command below, with any plugin name from the **Claude** column:
+1. Run the command below. The plugins are `roleplay` and `skill-tools`:
 
    ```
    /plugin install roleplay --marketplace wmgmm/myskills
@@ -50,7 +50,7 @@ If Claude says the skill is not installed, refresh the page and start another ne
 
 ### Copilot Agent
 
-1. Download the [zip](https://github.com/wmgmm/myskills/releases/latest/download/roleplay-difficultconvo.zip).
+1. In the Skills table, click **✓ Get zip** beside the skill. The zip saves to your Downloads folder.
 2. Create a new agent.
 3. Under **Skills**, click **Add** and choose the zip.
 4. In **Instructions**, type `use the attached skill`.
