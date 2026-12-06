@@ -1,5 +1,5 @@
 ---
-name: roleplay-difficultconvo
+name: roleplay-difficult-convo
 description: Lets you practise a difficult conversation with Mrs. Grudge, a grumpy neighbour knocking at 2 a.m. to complain about your noisy cats (Knox, Missy, Phoebe), who stays in character for the whole conversation. Use this when you ask to use the attached skill, practise a difficult conversation or start the Mrs. Grudge roleplay.
 ---
 

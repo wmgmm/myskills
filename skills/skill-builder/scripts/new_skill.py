@@ -2,7 +2,7 @@
 """Scaffold a new Claude skill in the wmgmm/myskills repository.
 
 Usage (from the repo root):
-    python skills/skill-builder/scripts/new_skill.py <name> [--plugin <plugin-name>]
+    python skills/skill-builder/scripts/new_skill.py <name>
 
 Copies template/ into skills/<name>/, sets the skill name, adds an evals stub
 and registers the skill in .claude-plugin/marketplace.json. A plugin that does
@@ -19,16 +19,16 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[3]
 TEMPLATE = REPO_ROOT / "template"
 MARKETPLACE = REPO_ROOT / ".claude-plugin" / "marketplace.json"
-DEFAULT_PLUGIN = "skill-tools"
 
 
 def main():
     parser = argparse.ArgumentParser(description="Scaffold a new Claude skill")
     parser.add_argument("name", help="lowercase letters, digits and hyphens, e.g. tidy-references")
-    parser.add_argument("--plugin", default=DEFAULT_PLUGIN, help=f"marketplace plugin to list the skill under (default: {DEFAULT_PLUGIN})")
+    parser.add_argument("--plugin", default=None, help="marketplace plugin to list the skill under (default: a new plugin with the skill's own name, so people install it by the name they see)")
     args = parser.parse_args()
 
     name = args.name
+    args.plugin = args.plugin or name
     if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", name) or len(name) > 64:
         sys.exit(f"error: '{name}' must be 1 to 64 characters: lowercase letters, digits and single hyphens")
 

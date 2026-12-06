@@ -6,9 +6,9 @@ This is a library of skills for Claude, and some will also work in Gemini and Co
 
 | Skill | It helps you | All chatbots | Copilot Agent |
 |---|---|---|---|
-| [`roleplay-difficultconvo`](skills/roleplay-difficultconvo) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats | [✓ Get file](skills-for-any-chatbot/roleplay-difficultconvo-SKILL.md) | [✓ Get zip](https://github.com/wmgmm/myskills/releases/latest/download/roleplay-difficultconvo.zip) |
+| [`roleplay-difficult-convo`](skills/roleplay-difficult-convo) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats | [✓ Get file](skills-for-any-chatbot/roleplay-difficult-convo-SKILL.md) | [✓ Get zip](https://github.com/wmgmm/myskills/releases/latest/download/roleplay-difficult-convo.zip) |
 | [`multi-style-explainer-video`](skills/multi-style-explainer-video) | Make a short animated explainer video from a topic, slide deck or document, with every idea in a different visual style | | |
-| [`skill-builder`](skills/skill-builder) | Build a new skill, test it and improve it until it works well | | |
+| [`skill-builder`](skills/skill-builder) | Build a new skill, test it and improve it iteratively | | |
 
 ## Use a skill
 
@@ -21,10 +21,10 @@ This is a library of skills for Claude, and some will also work in Gemini and Co
 
 ### Claude Code
 
-1. Run the command below. The plugins are `roleplay`, `video` and `skill-tools`:
+1. Run the command below, with the name of the skill you want from the Skills table:
 
    ```
-   /plugin install roleplay --marketplace wmgmm/myskills
+   /plugin install roleplay-difficult-convo --marketplace wmgmm/myskills
    ```
 
 2. The first time, press `y` when asked "Add marketplace?".
@@ -35,8 +35,8 @@ This is a library of skills for Claude, and some will also work in Gemini and Co
 1. In the sidebar, click **Plugins**.
 2. Click **Add**, then **Add marketplace**, then **Add from a repository**.
 3. Type `wmgmm/myskills`, select it and click **Sync**.
-4. Under **From your marketplaces**, click the **+** beside the plugin you want, for example `roleplay`.
-5. Start a new chat, type `/` and pick the skill, for example `roleplay-difficultconvo`.
+4. Under **From your marketplaces**, click the **+** beside the skill you want, for example `roleplay-difficult-convo`.
+5. Start a new chat, type `/` and pick the skill.
 
 ### Any chatbot
 

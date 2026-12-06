@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "skill-tools",
+      "name": "skill-builder",
       "description": "Build your own Claude skills, test them on real requests and improve them until they work well.",
       "source": "./",
       "strict": false,
@@ -18,16 +18,16 @@
       ]
     },
     {
-      "name": "roleplay",
+      "name": "roleplay-difficult-convo",
       "description": "Practise awkward conversations with a character who answers back.",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/roleplay-difficultconvo"
+        "./skills/roleplay-difficult-convo"
       ]
     },
     {
-      "name": "video",
+      "name": "multi-style-explainer-video",
       "description": "Turn a topic, slide deck or document into a short animated explainer video with a voiceover and captions.",
       "source": "./",
       "strict": false,

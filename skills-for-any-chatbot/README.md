@@ -8,4 +8,4 @@ Each file here is one complete skill. It works in Gemini, Copilot, Claude or any
 
 | File | It helps you |
 |---|---|
-| [`roleplay-difficultconvo-SKILL.md`](roleplay-difficultconvo-SKILL.md) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats |
+| [`roleplay-difficult-convo-SKILL.md`](roleplay-difficult-convo-SKILL.md) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats |

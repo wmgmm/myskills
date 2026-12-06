@@ -51,7 +51,7 @@ Every skill folder carries `LICENSE.txt` with the Apache License 2.0. `new_skill
 
 ## Workflow in this repo
 
-1. `python skills/skill-builder/scripts/new_skill.py <name> --plugin <plugin>` scaffolds the folder and registers it in the marketplace.
+1. `python skills/skill-builder/scripts/new_skill.py <name>` scaffolds the folder and registers it in the marketplace as a plugin with the same name as the skill, so the name people read in the README is the name they type to install.
 2. Write `SKILL.md` and `evals/evals.json`, then run the eval loop described in `SKILL.md`. Keep eval workspaces (`<name>-workspace/`) out of git; `.gitignore` covers them.
 3. Add a row to the "Skills" table in the root `README.md` and write the plugin description.
 4. `python skills/skill-builder/scripts/sync_chatbot_skills.py` copies each skill that works as a single file into `skills-for-any-chatbot/`. Add its row to the table in that folder's `README.md`.
