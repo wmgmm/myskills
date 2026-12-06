@@ -1,0 +1,21 @@
+{
+  "name": "myskills",
+  "owner": {
+    "name": "wmgmm"
+  },
+  "metadata": {
+    "description": "Claude skills from wmgmm, ready to install",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "skill-tools",
+      "description": "Build your own Claude skills, test them on real requests and improve them until they work well.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/skill-builder"
+      ]
+    }
+  ]
+}

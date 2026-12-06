@@ -1,0 +1,40 @@
+{
+  "skill_name": "skill-builder",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I keep writing the same kind of weekly project update for my team: three bullets on progress, one on risks, one on next week. Can you make that into a skill for this repo so Claude does it the same way each time?",
+      "expected_output": "A new skill folder under skills/ created with new_skill.py, a friendly two-sentence description, evals, and a marketplace entry. The validator passes.",
+      "files": [],
+      "expectations": [
+        "A folder skills/<name>/ exists with SKILL.md, LICENSE.txt and evals/evals.json",
+        "The SKILL.md description opens with a plain-language benefit and contains 'Use this when'",
+        "The skill is listed in .claude-plugin/marketplace.json",
+        "validate_skill.py --all reports no errors",
+        "No file outside skills/, .claude-plugin/ and README.md changed"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "The description on one of our skills reads like a wall of keywords. Make it friendlier for people browsing the marketplace without breaking when it triggers.",
+      "expected_output": "A rewritten description in the house two-sentence shape, checked against should-trigger and should-not-trigger queries, with the README row and plugin description updated to match.",
+      "files": [],
+      "expectations": [
+        "The new description follows the two-sentence shape in references/repo-conventions.md",
+        "The response shows or references trigger queries used to check the new description",
+        "The README table row and marketplace plugin description stay consistent with the new description"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "I've drafted a skill in skills/tidy-references but I have no idea if it helps. Can you test it properly?",
+      "expected_output": "Paired with-skill and baseline runs for each eval prompt, graded results, and a benchmark the author reviews before any rewrite.",
+      "files": [],
+      "expectations": [
+        "Each eval prompt ran once with the skill and once without it",
+        "A grading.json exists for each run with fields text, passed and evidence",
+        "The author sees the results before the skill changes"
+      ]
+    }
+  ]
+}
