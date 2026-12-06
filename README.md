@@ -8,7 +8,7 @@ This is a library of skills for Claude that also work in Gemini and Copilot. Bro
 
 | Skill | It helps you | Download | Claude plugin |
 |---|---|---|---|
-| [`roleplay-difficultconvo`](skills/roleplay-difficultconvo) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats | [Skill file](https://github.com/wmgmm/myskills/releases/latest/download/roleplay-difficultconvo-SKILL.md) · [Zip](https://github.com/wmgmm/myskills/releases/latest/download/roleplay-difficultconvo.zip) | `roleplay` |
+| [`roleplay-difficultconvo`](skills/roleplay-difficultconvo) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats | [Skill file](skills-for-any-chatbot/roleplay-difficultconvo-SKILL.md) · [Zip](https://github.com/wmgmm/myskills/releases/latest/download/roleplay-difficultconvo.zip) | `roleplay` |
 | [`skill-builder`](skills/skill-builder) | Build a new skill, test it and improve it until it works well | Needs Claude Code | `skill-tools` |
 
 ## Use a skill
@@ -22,7 +22,7 @@ This is a library of skills for Claude that also work in Gemini and Copilot. Bro
 
 ### Gemini or Copilot
 
-1. Download the skill file from the table above, or from [`skills-for-any-chatbot/`](skills-for-any-chatbot).
+1. Open the skill file from the table above and click the download button.
 2. Start a temporary chat.
 3. Attach the file with the **+** button. Use the skill file, not the zip.
 4. Send: `Use the attached skill for the following conversation`
