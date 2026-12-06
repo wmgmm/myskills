@@ -32,7 +32,7 @@ Three texts describe each skill. Write all three.
 | Text | Reader | Style |
 |---|---|---|
 | Plugin `description` in `marketplace.json` | A person browsing the marketplace | One plain sentence on the benefit. No jargon, no file formats, no trigger lists |
-| Row in the README table "Claude skills" | A person browsing GitHub | One plain sentence plus one example request in quotes |
+| Row in the README table "Skills" | A person browsing GitHub | One plain sentence plus one example request in quotes |
 | `description` in `SKILL.md` | Claude first, people second | Sentence one: the benefit in plain language. Sentence two starts "Use this when you ask to" and lists everyday requests (checked) |
 
 Example of a `SKILL.md` description:
@@ -53,7 +53,7 @@ Every skill folder carries `LICENSE.txt` with the Apache License 2.0. `new_skill
 
 1. `python skills/skill-builder/scripts/new_skill.py <name> --plugin <plugin>` scaffolds the folder and registers it in the marketplace.
 2. Write `SKILL.md` and `evals/evals.json`, then run the eval loop described in `SKILL.md`. Keep eval workspaces (`<name>-workspace/`) out of git; `.gitignore` covers them.
-3. Add a row to the "Claude skills" table in the root `README.md` and write the plugin description.
+3. Add a row to the "Skills" table in the root `README.md` and write the plugin description.
 4. `python skills/skill-builder/scripts/validate_skill.py --all` must print no errors.
 
 ## Git
