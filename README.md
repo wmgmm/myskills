@@ -1,6 +1,6 @@
 # Skills Library
 
-This is a library of skills for Claude that also work in Gemini and Copilot. Pick a skill from the table, then follow the steps for the AI you use.
+This is a library of skills for Claude, and some will also work in Gemini and Copilot.
 
 ## Skills
 
@@ -13,29 +13,10 @@ This is a library of skills for Claude that also work in Gemini and Copilot. Pic
 
 | You use | Do this |
 |---|---|
-| Copilot, Gemini or another chatbot | [Attach the skill file to a chat](#any-chatbot) |
-| Claude on the web | [Add this library under Plugins](#claude-on-the-web) |
 | Claude Code | [Run one install command](#claude-code) |
+| Claude on the web | [Add this library under Plugins](#claude-on-the-web) |
+| Copilot, Gemini or another chatbot | [Attach the skill file to a chat](#any-chatbot) |
 | Copilot Agent | [Add the zip to an agent](#copilot-agent) |
-
-### Any chatbot
-
-1. In the Skills table, click **✓ Get file** beside the skill. On the page that opens, click the download arrow at the top right. The file saves to your Downloads folder.
-2. Open Copilot or Gemini and start a new chat.
-3. Click **+** beside the message box and attach the file.
-4. Send: `Use the attached skill`
-
-The skill starts straight away. To finish, close the chat.
-
-### Claude on the web
-
-1. In the sidebar, click **Plugins**.
-2. Click **Add**, then **Add marketplace**, then **Add from a repository**.
-3. Type `wmgmm/myskills`, select it and click **Sync**.
-4. Under **From your marketplaces**, click the **+** beside the plugin you want, for example `roleplay`.
-5. Start a new chat, type `/` and pick the skill, for example `roleplay-difficultconvo`.
-
-If Claude says the skill is not installed, refresh the page and start another new chat.
 
 ### Claude Code
 
@@ -46,7 +27,22 @@ If Claude says the skill is not installed, refresh the page and start another ne
    ```
 
 2. The first time, press `y` when asked "Add marketplace?".
-3. Ask for the job in your own words.
+3. Tell Claude what you want to do, for example: `Start the Mrs. Grudge roleplay`
+
+### Claude on the web
+
+1. In the sidebar, click **Plugins**.
+2. Click **Add**, then **Add marketplace**, then **Add from a repository**.
+3. Type `wmgmm/myskills`, select it and click **Sync**.
+4. Under **From your marketplaces**, click the **+** beside the plugin you want, for example `roleplay`.
+5. Start a new chat, type `/` and pick the skill, for example `roleplay-difficultconvo`.
+
+### Any chatbot
+
+1. In the Skills table, click **✓ Get file** beside the skill. On the page that opens, click the download arrow at the top right. The file saves to your Downloads folder.
+2. Open Copilot or Gemini and start a new chat.
+3. Click **+** beside the message box and attach the file.
+4. Send: `Use the attached skill`
 
 ### Copilot Agent
 
@@ -56,7 +52,8 @@ If Claude says the skill is not installed, refresh the page and start another ne
 4. In **Instructions**, type `use the attached skill`.
 5. Save, then chat with the agent.
 
-## What skills are
+<details>
+<summary><b>What skills are</b></summary>
 
 Skills are folders of instructions, scripts and resources that an AI loads on its own when your request calls for them. A skill teaches the AI to do one job the same way each time, such as writing in your house style, analysing data with your method or running a routine task.
 
@@ -67,6 +64,8 @@ For more information, check out:
 - [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude)
 - [How to create custom skills](https://support.claude.com/en/articles/12512198-creating-custom-skills)
 - [Equipping agents for the real world with Agent Skills](https://anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)
+
+</details>
 
 ## About this library
 
