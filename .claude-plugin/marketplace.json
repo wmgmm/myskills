@@ -37,7 +37,7 @@
     },
     {
       "name": "lab-order",
-      "description": "Price a school science shopping list across three UK suppliers and get an Excel order sheet back.",
+      "description": "Price a science shopping list across three UK suppliers and get an Excel order sheet back.",
       "source": "./",
       "strict": false,
       "skills": [

@@ -1,6 +1,6 @@
 ---
 name: lab-order
-description: Turns a school science technician's shopping list into a priced order sheet in Excel, comparing Better Equipped, Scientific Laboratory Supplies and Philip Harris. Use this when you ask to price or order lab supplies, paste or attach a list of them, "order again", fill in a supplier comparison form, or "also check" another supplier. Browses supplier websites only in your visible Chrome through the Claude in Chrome extension; the maths, the choosing and the spreadsheet are done by the skill's own code.
+description: Turns a science shopping list into a priced order sheet in Excel, comparing Better Equipped, Scientific Laboratory Supplies and Philip Harris. Use this when you ask to price or order lab supplies, paste or attach a list of them, "order again", fill in a supplier comparison form, or "also check" another supplier. Browses supplier websites only in your visible Chrome through the Claude in Chrome extension; the maths, the choosing and the spreadsheet are done by the skill's own code.
 ---
 
 # Lab order: shopping list to Excel order sheet

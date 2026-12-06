@@ -8,7 +8,7 @@ This is a library of skills for Claude, and some will also work in Gemini and Co
 |---|---|---|---|
 | [`roleplay-difficult-convo`](skills/roleplay-difficult-convo) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats | [✓ Get file](skills-for-any-chatbot/roleplay-difficult-convo-SKILL.md) | [✓ Get zip](https://github.com/wmgmm/myskills/releases/latest/download/roleplay-difficult-convo.zip) |
 | [`multi-style-explainer-video`](skills/multi-style-explainer-video) | Make a short animated explainer video from a topic, slide deck or document, with every idea in a different visual style | | |
-| [`lab-order`](skills/lab-order) | Turn a school science shopping list into a priced order sheet in Excel, comparing three UK suppliers | | |
+| [`lab-order`](skills/lab-order) | Turn a science shopping list into a priced order sheet in Excel, comparing three UK suppliers | | |
 | [`skill-builder`](skills/skill-builder) | Build a new skill, test it and improve it iteratively | | |
 
 ## Use a skill
