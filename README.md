@@ -1,4 +1,4 @@
-> **Note:** This repository is our library of skills for Claude, Gemini and Copilot, laid out like Anthropic's public skills repository, [anthropics/skills](https://github.com/anthropics/skills/tree/main). For information about the Agent Skills standard, see [agentskills.io](https://agentskills.io).
+> **Note:** This repository is our library of skills for Claude, Gemini and Copilot. For information about the Agent Skills standard, see [agentskills.io](https://agentskills.io).
 
 # Skills Library
 
@@ -6,9 +6,9 @@ This is a library of skills for Claude that also work in Gemini and Copilot. Bro
 
 ## What skills are
 
-Skills are folders of instructions, scripts and resources that Claude loads on its own when your request calls for them. A skill teaches Claude to do one job the same way each time, such as writing in your house style, analysing data with your method or running a routine task.
+Skills are folders of instructions, scripts and resources that an AI loads on its own when your request calls for them. A skill teaches the AI to do one job the same way each time, such as writing in your house style, analysing data with your method or running a routine task.
 
-You could explain a job to Claude every time you need it done, or you could hand over the instructions once. A skill is the second option.
+You could explain a job to an AI every time you need it done, or you could hand over the instructions once. A skill is the second option.
 
 For more information, check out:
 - [What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills)
@@ -20,14 +20,14 @@ For more information, check out:
 
 The library holds the skills we build and use ourselves, shared so that anyone can install them, read them and borrow the patterns.
 
-Each skill sits in its own subfolder of `skills/`, with a `SKILL.md` file holding the instructions and metadata Claude uses. Some skills add scripts Claude runs, reference documents Claude reads on demand, and assets used in the output.
+Each skill sits in its own subfolder of `skills/`, with a `SKILL.md` file holding the instructions and metadata the AI uses. Some skills add scripts the AI runs, reference documents the AI reads on demand, and assets used in the output.
 
 ```
 skills/
 ├── <skill-name>/
 │   ├── SKILL.md        instructions and metadata
-│   ├── scripts/        optional: code Claude runs
-│   ├── references/     optional: documents Claude reads on demand
+│   ├── scripts/        optional: code the AI runs
+│   ├── references/     optional: documents the AI reads on demand
 │   └── assets/         optional: files used in the output
 └── <another-skill>/
     └── SKILL.md
@@ -51,7 +51,7 @@ These skills are provided for demonstration and educational purposes. Test a ski
 | Skill | It helps you | Install with plugin |
 |---|---|---|
 | [`skill-builder`](skills/skill-builder) | Build a new skill, test it and improve it until it works well | `skill-tools` |
-| [`roleplay-difficultconvo`](skills/roleplay-difficultconvo) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats. "Use the attached skill for the following conversation" | `workplace-skills` |
+| [`roleplay-difficultconvo`](skills/roleplay-difficultconvo) | Practise a difficult conversation with Mrs. Grudge, a neighbour who is cross about your cats. "Use the attached skill for the following conversation" | `roleplay` |
 
 More skills arrive here as we add them.
 
@@ -68,7 +68,7 @@ Skills install as plugins. Pick a plugin name from the table above and install i
 For example:
 
 ```
-/plugin install workplace-skills --marketplace wmgmm/myskills
+/plugin install roleplay --marketplace wmgmm/myskills
 ```
 
 The first time, Claude Code asks "Add marketplace?". Press `y` to add `wmgmm/myskills`. You then review the plugin and choose where to install it. You are asked this once; later installs from this library skip it.
@@ -100,7 +100,7 @@ A skill that runs scripts, such as `skill-builder`, needs Claude Code.
 
 ## Creating a basic skill
 
-A skill needs one folder and one file. `SKILL.md` opens with two frontmatter fields, then the instructions Claude follows:
+A skill needs one folder and one file. `SKILL.md` opens with two frontmatter fields, then the instructions the AI follows:
 
 ```
 ---

@@ -18,8 +18,8 @@
       ]
     },
     {
-      "name": "workplace-skills",
-      "description": "Practise awkward conversations at work with a character who answers back.",
+      "name": "roleplay",
+      "description": "Practise awkward conversations with a character who answers back.",
       "source": "./",
       "strict": false,
       "skills": [
