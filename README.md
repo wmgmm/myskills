@@ -47,14 +47,7 @@ These skills are provided for demonstration and educational purposes. Test a ski
 
 ### Claude Code
 
-Add this repository as a marketplace, then install a plugin:
-
-```
-/plugin marketplace add wmgmm/myskills
-/plugin install skill-tools@myskills
-```
-
-On Claude Code 2.1.275 or later, one line does both:
+Install a plugin with one line (Claude Code 2.1.275 or later):
 
 ```
 /plugin install skill-tools --marketplace wmgmm/myskills
