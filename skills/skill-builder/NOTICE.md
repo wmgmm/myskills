@@ -10,3 +10,5 @@ Changes made for the wmgmm/myskills repository:
 - Added the "Working in this repository" section to `SKILL.md`.
 - Added `references/repo-conventions.md`, `scripts/new_skill.py`, `scripts/validate_skill.py` and `evals/evals.json`.
 - Updated references to the skill's name in `references/schemas.md`, `scripts/aggregate_benchmark.py` and `scripts/utils.py`.
+- Aligned the workspace layout in `SKILL.md` with what the scripts read (`eval-<ID>-<name>/<config>/run-1/outputs/`), set the test prompt count to 3 to 5, and added a line on testing multi-turn skills.
+- `eval-viewer/generate_review.py` also looks for `eval_metadata.json` two folders above a run, and `scripts/aggregate_benchmark.py` reports the real number of runs.
