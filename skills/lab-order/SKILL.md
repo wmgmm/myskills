@@ -27,8 +27,9 @@ First, every time: `bash S/scripts/setup.sh` (or `bash S/scripts/setup.sh <folde
 `lab command`. If it prints `NOT READY`, give the technician the `fix:` line in plain words and stop. Then `cd` to the working folder
 and run everything from there. Every path below (`lists/`, `config/`, `suppliers/`, `data/`, `prompts/`) is inside the working folder.
 Shorthand used below: `LAB="<the lab command that setup printed>"`.
-On the first order, if setup notes that the delivery address is not set, ask once for the name to put under "Requested by" and the
-delivery address, and write them into `config/finance-layout.yaml` (`defaults`). A sheet can be made without them; it then says so.
+On the first order, if setup notes that the delivery address is not set, ask once, with the up-front questions (it does not count towards
+the 3), for the name to put under "Requested by" and the delivery address, and write them into `config/finance-layout.yaml` (`defaults`).
+If they skip it, carry on: the sheet is still made, and the Done message gets one line, `⚠ Delivery address not set; the sheet says so.`
 
 ## Hard rules
 - **Browse only with the Claude in Chrome extension in their live Chrome window** (`mcp__claude-in-chrome__*` tools), so they can see what you are doing. Never use WebFetch, WebSearch, curl, Playwright or any headless/background browser to read supplier sites. If Chrome isn't connected, stop and ask them to open Chrome (signed in to the extension); do not fall back.
@@ -224,7 +225,7 @@ the search), then `$LAB import ... --replace`.
      "made to order" → unknown, with `leadTimeDays` ≈ N working days. Anything else → unknown.
    - Pace: about 3 to 5 s per page in all (the wait after `navigate` counts), not faster.
    - Prices: record the single-pack price; a bulk offer ("Buy 10+ save 8 %") goes in `note`.
-   - Write the reply to `data/replies/<job with : replaced by _>.json` in exactly the shape in `prompts/discover.md` ("## Answer" section): `status` found | not_found | login_required | blocked, `candidates[]` (`productCode, name, priceExVat "12.34", packSize, unit, stock, leadTimeDays, hazard, sdsUrl, imageUrl, pageUrl, pageTimestamp, match`), `pagesVisited[]` (every page incl. the search page), `note` (<200 chars).
+   - Write the reply to `data/replies/<job with : replaced by _>.json` in exactly the shape in `prompts/discover.md` ("## Answer" section): `status` found | not_found | login_required | blocked, `candidates[]` (`productCode, name, priceExVat "12.34", packSize, unit` (g, kg, ml, L, m, or `each` for countable items)`, stock, leadTimeDays, hazard, sdsUrl, imageUrl, pageUrl, pageTimestamp, match`), `pagesVisited[]` (every page incl. the search page), `note` (<200 chars).
      `match` is "same" only when it is clearly the item (same size, strength, grade); else "check" or "unsure". Never guess a price.
    - Save it: `$LAB record --job <job> --file data/replies/<file>.json`. The code checks it (on-site links, price sanity, data shape) and saves it to the database. If it says **NOT saved**, read the reason; fix only genuine reading mistakes (e.g. you copied the inc-VAT price) by re-reading the page; never bend a value to pass.
      If you read it correctly and it's still refused, don't retry: use the "Found but not saved" line, add one `⚠` line at Done with the
@@ -263,7 +264,9 @@ Work the same way on item 60 as on item 1. Don't keep progress in your head:
    products themselves differ in a way they'd care about (aseptic vs sterile, jointed vs plain, nutrient vs plain agar, different strength).
    Never re-ask something you settled in the up-front questions.
    Check the picks too (`picked[].chosen` and `why`): the code prefers a sure match over a cheaper one it could not confirm. If the cheaper
-   product is clearly the same item, `choose` it, above all when that also drops a supplier and its delivery charge from the order.
+   product is clearly the same item and pack, `choose` it, above all when that also drops a supplier and its delivery charge from the order.
+   If it is the same thing in a different size (a 1 kg tub for a 500 g line), use `pick <productId>` instead: it goes on this order as a
+   close match to check and is not remembered as the exact item. Say the size change in the item's line and in the notes file.
 3. Send the "Picked" line (or `So far:` while questions remain). Add one line per supplier only if there are 3 or more suppliers or a delivery charge is unknown.
 4. Remaining questions (`questions[]`, `notFound[]`): **max 3 at a time**, plainest first, each with your recommendation and the alternatives by number, e.g.
    same short style: `1. **Copper sulfate**: Philip Harris £8.40 ★ / SLS £11.70 / your call?` (one line each, ★ = your pick). "your call" → decide and say which in one line.
