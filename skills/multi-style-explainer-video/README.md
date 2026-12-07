@@ -40,15 +40,48 @@ Tested on Ubuntu. macOS and Windows are expected to work but have not been teste
 
 ## Ask for a video
 
-> Make a one minute explainer video for new starters about how to report a safety concern, from
-> this deck: ~/Documents/safety-induction.pptx
+Start from whatever you have. Say who it is for and roughly how long, or let Claude ask.
 
-> Make a short video from what is in ~/Documents/induction-pack
+**You have a document.** A PDF, slide deck, Word file or notes.
 
-> Make a one minute video of today's top three news stories
+> Make a one minute video of the key points in ~/Documents/new-policy.pdf, for staff who will
+> not read the whole thing.
 
-> Make a 45 second video explaining compound interest to teenagers. Every idea in a different
-> visual style. Our colours are navy and orange.
+**You have some text.** Paste it straight into the chat.
+
+> Turn this into a 45 second video for our newsletter: [paste your text]
+
+**You have a web page.**
+
+> Make a short video explaining this page to a new student: https://example.org/how-to-apply
+
+**You have a folder of material.**
+
+> Make a two minute video from what is in ~/Documents/induction-pack. Pick the three things a
+> new starter most needs.
+
+**You only have a topic.** Claude finds and saves sources first.
+
+> Make a 45 second video explaining compound interest to teenagers.
+
+**You want it in your brand.**
+
+> Take the colours from https://example.org
+
+**Ideas for what to make**
+
+- A summary of a long report or policy for people who will not read it.
+- A welcome or induction video for new starters.
+- A "how to" for one task: book a room, claim expenses, report a concern.
+- A teaser for a talk, a course or an event, from its slides.
+- A plain-language version of a paper or a grant, for the public.
+- A recap of a meeting or workshop, from the notes.
+
+**You can also say**
+
+- How it should feel: "keep it serious", "make it funny", "no jokes about X".
+- What must be in or out: "must mention the deadline", "leave out the costs".
+- Changes afterwards: "shorter", "swap scene 3", "use a different voice".
 
 Claude will offer a few quick questions, then show you a storyboard to approve, then the script
 line by line, then voice samples, then the video. Say what to change at any point. Each new
@@ -57,15 +90,6 @@ version is saved beside the last; nothing is overwritten.
 ## Good to know
 
 - Music is optional and is not supplied. Give Claude a track you have the right to use.
-- Videos stay on your computer. Nothing is uploaded or published. The only text that leaves
-  your machine is the script, and only if you choose the ElevenLabs voice.
 - Facts in the video come from your source, or from pages Claude has actually read and saved in
   the project's `source/` folder. It is told never to invent a statistic, quote or name; still, check
   the script at the approval step, because you are the one who knows the subject.
-
-## Licences
-
-This skill includes helper files copied from HyperFrames (Copyright 2026 HeyGen, Inc.,
-Apache-2.0; see `vendor/hyperframes/NOTICE.md` and `LICENSE`) and nine fonts under the SIL Open
-Font License or Apache-2.0 (see `assets/fonts/FONTS.md`). This skill is not affiliated with or
-endorsed by HeyGen.
