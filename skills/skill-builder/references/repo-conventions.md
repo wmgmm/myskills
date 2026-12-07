@@ -41,6 +41,15 @@ Example of a `SKILL.md` description:
 
 Reasons for this shape: Claude sees the `name` and `description` of each installed skill and nothing else until it chooses one, so the description works as a classifier prompt. Trigger phrases written the way a person types match real requests better than keyword lists. Keep the description under 1,024 characters (checked) and free of angle brackets (checked).
 
+## A skill's own README
+
+A skill that has a `README.md` for people gives the install steps before anything else it asks of them, in this order:
+
+1. **From the marketplace (recommended):** the command `/plugin install <name> --marketplace wmgmm/myskills` in its own code block, then "Press `y` when Claude Code asks to add the marketplace", then "Ask for ..." pointing at the examples.
+2. **By hand:** for someone who has the folder as a download or a zip. Move it into `~/.claude/skills/`.
+
+"Ask for ..." examples start from what the reader has (a document, some text, a web page, a folder, only a topic), not from what we happened to test. Follow them with a short list of ideas for what to make.
+
 ## Language and style
 
 UK English. No em dashes in our own copy. Text copied from an upstream source keeps its original wording.

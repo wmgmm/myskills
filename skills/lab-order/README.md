@@ -6,6 +6,27 @@ The skill's code then picks the cheapest sensible basket, delivery included, and
 
 It only looks things up. It never signs in, never adds to a basket and never orders.
 
+## Install
+
+**From the marketplace (recommended).** In Claude Code:
+
+1. Run this command:
+
+   ```
+   /plugin install lab-order --marketplace wmgmm/myskills
+   ```
+
+2. Press `y` when Claude Code asks to add the marketplace.
+3. Ask for an order (see below).
+
+**By hand, if you have the folder as a download or a zip.**
+
+1. Make sure you have the folder `lab-order`, with `SKILL.md` inside it.
+2. Move that folder into your Claude Code skills folder: `~/.claude/skills/`
+3. Start Claude Code and ask for an order (see below).
+
+No other skill or plugin is needed.
+
 ## What your computer needs
 
 - **Claude Code** with the **Claude in Chrome** extension connected.
