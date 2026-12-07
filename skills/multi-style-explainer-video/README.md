@@ -11,7 +11,20 @@ before showing it to you.
 
 ## Install
 
-1. Unzip so that you have the folder `multi-style-explainer-video` (containing `SKILL.md`).
+**From the marketplace (recommended).** In Claude Code:
+
+1. Run this command:
+
+   ```
+   /plugin install multi-style-explainer-video --marketplace wmgmm/myskills
+   ```
+
+2. Press `y` when Claude Code asks to add the marketplace.
+3. Ask for a video (see below).
+
+**By hand, if you have the folder as a download or a zip.**
+
+1. Make sure you have the folder `multi-style-explainer-video`, with `SKILL.md` inside it.
 2. Move that folder into your Claude Code skills folder:
    - macOS and Linux: `~/.claude/skills/`
    - Windows: `%USERPROFILE%\.claude\skills\`
