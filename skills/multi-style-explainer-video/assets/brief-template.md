@@ -12,7 +12,7 @@ Started <DATE>.
 - Length (a guide, not a limit):
 - The one thing a viewer should remember:
 - Tone and any twist:
-- Brand colours (ground, two accents) and colours to avoid:
+- Brand colours (ground, two accents), the website or document they came from, and colours to avoid:
 - Must include:
 - Must avoid:
 - Voice:

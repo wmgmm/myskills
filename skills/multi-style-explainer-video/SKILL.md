@@ -75,7 +75,8 @@ choose questions, ask them in one batch, and leave out any the request has alrea
 - Roughly how long? (A guide, not a limit. Shorter and faster usually wins.)
 - What is the one thing a viewer should remember?
 - Tone: how witty? Any twist or running joke? (Default: witty, no twist.)
-- Brand colours: a background and two accent colours? Any colours to avoid?
+- Brand colours: is there a website or brand document to take them from? (Preferred.) Or name a
+  background and two accent colours. Any colours to avoid?
 - Anything that must be included, or must not be?
 
 If they skip, choose sensible answers yourself and state them in one short list with the
@@ -90,6 +91,21 @@ storyboard. Record all answers in `BRIEF.md` and in `video.json`: `audience`, `m
   leave `danger` as that colour.
 - `banned` is a list of hex values (`"#CC785C"`) that must not appear anywhere in a scene. It
   matches exact values only, so also name the colour to avoid in each scene's world text.
+
+**Where brand colours come from, in order of preference:**
+
+1. A brand source the user points to: a website, a brand guide or a branded document. Run
+   `python3 S/scripts/brand_colours.py <web address or file>` for a website, a stylesheet or a text
+   brand guide; it lists the colours the source uses and any it names itself. For a PDF, deck or
+   logo, run `extract_source.py` and read the colours from the page images. Use a source the user
+   gave for content as the brand source only if they say it carries their brand.
+2. Colours the user states, as names or hex codes.
+3. Neither: keep the defaults already in `video.json` (charcoal ground, blue and gold accents).
+
+Colours taken from a source are candidates, not a decision: a much-used colour can belong to a
+cookie banner or a widget, and a colour read from a picture is an estimate. At gate 1, show the
+four hex codes you chose (ground, ink, two accents) and where each came from, and ask the user
+to confirm or correct them. Record the source in `BRIEF.md`.
 
 Brand colours bookend the film (open, close, captions); the scenes in between each use their
 own world's colours. Tell the user this at gate 1, because some expect their colours throughout.
